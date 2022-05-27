@@ -18,6 +18,7 @@
 
 - No obviously insecure operations should be allowed, like [network requests](https://community.adobe.com/t5/acrobat-sdk-discussions/how-to-enable-net-soap-soap-in-pdf-to-work-in-adobe-reader-2018-without-methodnotallowed/td-p/9913680) from within the document.
 - Design this with an eye towards make it difficult to cause memory corruption: https://nvd.nist.gov/vuln/detail/CVE-2020-13547
+- Also see: https://security.stackexchange.com/questions/246089/what-pdf-file-format-alternative-should-i-choose-if-i-am-looking-for-more-securi
 
 ## Customization
 
